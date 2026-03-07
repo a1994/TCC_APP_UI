@@ -285,7 +285,7 @@ const NameScreenNew = () => {
     if (name.trim()) {
       updateUserData('name', name)
       updateProgress(3)
-      navigate('/age')
+      navigate('/phone')
     }
   }
 

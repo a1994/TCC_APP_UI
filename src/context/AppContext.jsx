@@ -13,11 +13,13 @@ export const useAppContext = () => {
 export const AppProvider = ({ children }) => {
   const [userData, setUserData] = useState({
     name: '',
+    phone: '',
     age: '',
     gender: '',
     startedJourney: null
   })
 
+  const [quizAnswers, setQuizAnswers] = useState({})
   const [currentStep, setCurrentStep] = useState(0)
 
   const updateUserData = (field, value) => {
@@ -39,6 +41,17 @@ export const AppProvider = ({ children }) => {
     setCurrentStep(step)
   }
 
+  const updateQuizAnswer = (questionId, answer) => {
+    setQuizAnswers(prev => ({
+      ...prev,
+      [questionId]: answer
+    }))
+  }
+
+  const resetQuiz = () => {
+    setQuizAnswers({})
+  }
+
   const value = {
     userData,
     updateUserData,
@@ -46,7 +59,10 @@ export const AppProvider = ({ children }) => {
     nextStep,
     previousStep,
     setCurrentStep,
-    updateProgress
+    updateProgress,
+    quizAnswers,
+    updateQuizAnswer,
+    resetQuiz
   }
 
   return <AppContext.Provider value={value}>{children}</AppContext.Provider>

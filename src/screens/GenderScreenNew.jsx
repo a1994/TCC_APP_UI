@@ -224,7 +224,7 @@ const GenderScreenNew = () => {
     if (gender) {
       updateUserData('gender', gender)
       updateProgress(5)
-      navigate('/insights')
+      navigate('/quiz')
     }
   }
 

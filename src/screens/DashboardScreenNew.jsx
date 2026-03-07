@@ -1,7 +1,8 @@
-import React, { useState } from 'react'
+import React, { useState, useMemo } from 'react'
 import styled from 'styled-components'
 import { useNavigate } from 'react-router-dom'
 import { useAppContext } from '../context/AppContext'
+import { calculateScore, getScoreInterpretation } from '../data/questionsData'
 
 const Container = styled.div`
   flex: 1;
@@ -404,15 +405,25 @@ const MobileProductPanel = styled.div`
 
 const DashboardScreenNew = () => {
   const navigate = useNavigate()
-  const { userData, updateProgress } = useAppContext()
+  const { userData, updateProgress, quizAnswers, resetQuiz } = useAppContext()
   const [activeTab, setActiveTab] = useState('score')
   const [activeSubTab, setActiveSubTab] = useState('tobacco')
+
+  // Calculate score from quiz answers
+  const score = useMemo(() => calculateScore(quizAnswers), [quizAnswers])
+  const scoreInfo = useMemo(() => getScoreInterpretation(score), [score])
+  const maxScore = 36
+  const scorePercent = (score / maxScore) * 100
 
   const name = userData.name || 'User'
   const age = userData.age || '—'
   const gender = userData.gender || '—'
   const initials = name.charAt(0).toUpperCase()
-  const scorePercent = (30 / 36) * 100
+
+  const handleRetakeTest = () => {
+    resetQuiz()
+    navigate('/quiz')
+  }
 
   const products = [
     {
@@ -509,24 +520,28 @@ const DashboardScreenNew = () => {
               <Tab active={activeSubTab === 'habits'}  onClick={() => setActiveSubTab('habits')}>Habits &amp; Attempts</Tab>
             </SubTabRow>
 
-            <DependencyBadge>Severe Dependency</DependencyBadge>
+            <DependencyBadge style={{ background: `${scoreInfo.color}15`, color: scoreInfo.color }}>
+              {scoreInfo.level}
+            </DependencyBadge>
 
             <ScoreCard>
-              <ScoreLabel>Health Score</ScoreLabel>
-              <ScoreValue>30/36</ScoreValue>
+              <ScoreLabel>Your Quit Test Score</ScoreLabel>
+              <ScoreValue>{score}/{maxScore}</ScoreValue>
               <HealthBarWrap>
-                <HealthBarFill pct={scorePercent} />
+                <HealthBarFill pct={scorePercent} style={{ background: scoreInfo.color }} />
               </HealthBarWrap>
             </ScoreCard>
 
-            <YouAreText>you are less healthy than 80% of people.</YouAreText>
+            <YouAreText style={{ fontSize: '18px', fontWeight: 500, color: '#2D3748', marginBottom: '12px' }}>
+              Recommended: {scoreInfo.recommendation}
+            </YouAreText>
 
             <PlanRow>
               <PlanBtn filled onClick={() => {}}>Your Quit Plan</PlanBtn>
               <PlanBtn onClick={() => {}}>Progress Roadmap</PlanBtn>
             </PlanRow>
 
-            <RetakeBtn>
+            <RetakeBtn onClick={handleRetakeTest}>
               <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
                 <path d="M4 11a7 7 0 1 0 1.5-4.3" stroke="#801F27" strokeWidth="1.5" strokeLinecap="round"/>
                 <polyline points="1,5 4.5,7 6,3" stroke="#801F27" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" fill="none"/>
@@ -535,8 +550,7 @@ const DashboardScreenNew = () => {
             </RetakeBtn>
 
             <DescText>
-              You show signs of strong <strong>physical, emotional, and habitual</strong> dependence.
-              A long-term, structured approach is essential to break the cycle, reduce health risks, and avoid relapse.
+              {scoreInfo.details}
             </DescText>
           </>
         )}
