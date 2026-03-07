@@ -28,7 +28,7 @@ const Rail = styled.div`
 `
 const RailThumb = styled.div`
   width: 28px; height: 66px;
-  background: #2D3748; border-radius: 31px;
+  background: rgb(45, 55, 72); border-radius: 31px;
   position: absolute; top: 32px;
   display: flex; flex-direction: column;
   align-items: center; justify-content: center; gap: 4px;
@@ -62,7 +62,7 @@ const MobileAvatar = styled.div`
   background: #D5D0B8;
   display: flex; align-items: center; justify-content: center;
   font-family: 'Figtree', sans-serif;
-  font-size: 20px; font-weight: 600; color: #2D3748;
+  font-size: 20px; font-weight: 600; color: rgb(45, 55, 72);
   flex-shrink: 0;
 `
 const MobileUserInfo = styled.div`
@@ -71,7 +71,7 @@ const MobileUserInfo = styled.div`
 const MobileUserName = styled.div`
   font-family: 'Figtree', sans-serif;
   font-size: 16px; font-weight: 600;
-  color: #2D3748; letter-spacing: -0.4px;
+  color: rgb(45, 55, 72); letter-spacing: -0.4px;
 `
 const MobileUserMeta = styled.div`
   font-family: 'Figtree', sans-serif;
@@ -81,13 +81,13 @@ const MobileUserMeta = styled.div`
 const MobileReportTitle = styled.div`
   font-family: 'Figtree', sans-serif;
   font-size: 18px; font-weight: 600;
-  color: #2D3748; letter-spacing: -0.5px;
+  color: rgb(45, 55, 72); letter-spacing: -0.5px;
   margin-left: auto;
 `
 const ReportTitle = styled.div`
   font-family: 'Figtree', sans-serif;
   font-size: 22px; font-weight: 500;
-  color: #2D3748; letter-spacing: -0.44px;
+  color: rgb(45, 55, 72); letter-spacing: -0.44px;
   line-height: 1.3;
   margin-bottom: 40px;
 `
@@ -97,14 +97,14 @@ const AvatarCircle = styled.div`
   overflow: hidden;
   display: flex; align-items: center; justify-content: center;
   font-family: 'Figtree', sans-serif;
-  font-size: 36px; font-weight: 600; color: #2D3748;
+  font-size: 36px; font-weight: 600; color: rgb(45, 55, 72);
   margin-bottom: 16px;
   img { width: 100%; height: 100%; object-fit: cover; }
 `
 const UserName = styled.div`
   font-family: 'Figtree', sans-serif;
   font-size: 20px; font-weight: 500;
-  color: #2D3748; letter-spacing: -0.6px;
+  color: rgb(45, 55, 72); letter-spacing: -0.6px;
   margin-bottom: 10px;
 `
 const UserMeta = styled.div`
@@ -116,7 +116,7 @@ const MetaBlock = styled.div`
 const MetaValue = styled.div`
   font-family: 'Figtree', sans-serif;
   font-size: 20px; font-weight: 500;
-  color: #2D3748; letter-spacing: -0.6px;
+  color: rgb(45, 55, 72); letter-spacing: -0.6px;
 `
 const MetaLabel = styled.div`
   font-family: 'Figtree', sans-serif;
@@ -160,7 +160,7 @@ const Tab = styled.button`
   border: 1.5px solid ${p => p.active ? '#0A4A7A' : 'rgba(45,55,72,0.3)'};
   font-family: 'Figtree', sans-serif;
   font-size: 16px; font-weight: 500;
-  color: ${p => p.active ? '#FFFEF5' : '#2D3748'};
+  color: ${p => p.active ? '#FFFEF5' : 'rgb(45, 55, 72)'};
   cursor: pointer; transition: all 0.2s; white-space: nowrap;
   &:hover { border-color: #0A4A7A; }
 `
@@ -176,7 +176,7 @@ const DependencyBadge = styled.div`
   background: rgba(45,55,72,0.10);
   font-family: 'Figtree', sans-serif;
   font-size: 14px; font-weight: 500;
-  color: #2D3748;
+  color: rgb(45, 55, 72);
   margin-bottom: 20px;
   align-self: flex-start;
 `
@@ -228,7 +228,7 @@ const PlanBtn = styled.button`
   border: 1.5px solid ${p => p.filled ? '#0A4A7A' : 'rgba(45,55,72,0.28)'};
   font-family: 'Figtree', sans-serif;
   font-size: 16px; font-weight: 500;
-  color: ${p => p.filled ? '#FFFEF5' : '#2D3748'};
+  color: ${p => p.filled ? '#FFFEF5' : 'rgb(45, 55, 72)'};
   cursor: pointer; transition: all 0.2s;
   &:hover { border-color: #0A4A7A; }
 `
@@ -238,7 +238,7 @@ const RetakeBtn = styled.button`
   background: none; border: none; cursor: pointer;
   font-family: 'Figtree', sans-serif;
   font-size: 14px; font-weight: 500;
-  color: #2D3748; margin-bottom: 20px;
+  color: rgb(45, 55, 72); margin-bottom: 20px;
   align-self: flex-start;
 `
 
@@ -249,7 +249,7 @@ const DescText = styled.p`
   line-height: 1.6;
   margin-bottom: 24px;
   max-width: 720px;
-  strong { font-weight: 600; color: #2D3748; }
+  strong { font-weight: 600; color: rgb(45, 55, 72); }
 `
 
 const AnalyticsCard = styled.div`
@@ -291,7 +291,7 @@ const FAQBtn = styled.button`
 const ProductPanel = styled.div`
   width: 270px;
   flex-shrink: 0;
-  background: #2D3748;
+  background: rgb(45, 55, 72);
   display: flex; flex-direction: column;
   padding: 28px 20px 28px;
   overflow-y: auto;
@@ -381,7 +381,7 @@ const BuyNowBtn = styled.button`
   margin-left: auto;
   height: 38px; padding: 0 20px;
   border-radius: 20px; border: none;
-  background: #EAE7D4; color: #2D3748;
+  background: #EAE7D4; color: rgb(45, 55, 72);
   font-family: 'Figtree', sans-serif;
   font-size: 14px; font-weight: 600;
   cursor: pointer; white-space: nowrap;
@@ -394,7 +394,7 @@ const MobileProductPanel = styled.div`
   @media (max-width: 1000px) {
     display: flex;
     flex-direction: column;
-    background: #2D3748;
+    background: rgb(45, 55, 72);
     margin: 16px 16px 24px;
     border-radius: 20px;
     padding: 24px 20px;
@@ -532,7 +532,7 @@ const DashboardScreenNew = () => {
               </HealthBarWrap>
             </ScoreCard>
 
-            <YouAreText style={{ fontSize: '18px', fontWeight: 500, color: '#2D3748', marginBottom: '12px' }}>
+            <YouAreText style={{ fontSize: '18px', fontWeight: 500, color: 'rgb(45, 55, 72)', marginBottom: '12px' }}>
               Recommended: {scoreInfo.recommendation}
             </YouAreText>
 

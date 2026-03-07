@@ -9,7 +9,7 @@ const AppContainer = styled.div`
   width: 100vw;
   height: 100vh;
   display: flex;
-  background: #2D3748;
+  background: rgb(45, 55, 72);
   position: relative;
   overflow: hidden;
 

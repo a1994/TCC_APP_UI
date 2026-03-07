@@ -24,7 +24,7 @@ const Container = styled.div`
 const BgShape = styled.div`
   position: absolute;
   inset: 0;
-  background: #2D3748;
+  background: rgb(45, 55, 72);
   clip-path: ellipse(68% 110% at 30% 50%);
   z-index: 0;
 
@@ -91,7 +91,7 @@ const GetStartedButton = styled.button`
   height: 75px;
   border-radius: 37.5px;
   background: #F2EFE0;
-  color: #2D3748;
+  color: rgb(45, 55, 72);
   font-family: 'Figtree', sans-serif;
   font-size: 26px;
   font-weight: 500;
@@ -119,7 +119,7 @@ const ArrowPill = styled.div`
   width: 94px;
   height: 67px;
   margin-left: 16px;
-  background: #2D3748;
+  background: rgb(45, 55, 72);
   border-radius: 33.5px;
   display: flex;
   align-items: center;

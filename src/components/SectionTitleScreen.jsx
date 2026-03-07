@@ -48,7 +48,7 @@ const NavBtn = styled.button`
   font-family: 'Figtree', sans-serif;
   font-size: 18px;
   font-weight: 500;
-  color: #2D3748;
+  color: rgb(45, 55, 72);
   background: none;
   border: none;
   cursor: pointer;
@@ -86,7 +86,7 @@ const SectionTitle = styled.h1`
   font-family: 'Figtree', sans-serif;
   font-size: 52px;
   font-weight: 600;
-  color: #2D3748;
+  color: rgb(45, 55, 72);
   margin-bottom: 24px;
   letter-spacing: -2px;
   line-height: 1.1;

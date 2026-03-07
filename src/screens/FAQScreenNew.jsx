@@ -28,7 +28,7 @@ const FAQBadge = styled.div`
   font-family: 'Figtree', sans-serif;
   font-size: 16px;
   font-weight: 500;
-  color: #2D3748;
+  color: rgb(45, 55, 72);
   letter-spacing: -0.32px;
   width: fit-content;
   margin-bottom: 20px;
@@ -38,7 +38,7 @@ const PageHeading = styled.h1`
   font-family: 'Figtree', sans-serif;
   font-size: 45px;
   font-weight: 500;
-  color: #2D3748;
+  color: rgb(45, 55, 72);
   letter-spacing: -1.8px;
   line-height: 54px;
   margin: 0 0 48px 0;
@@ -78,7 +78,7 @@ const AccQuestion = styled.span`
   font-family: 'Figtree', sans-serif;
   font-size: 20px;
   font-weight: 500;
-  color: #2D3748;
+  color: rgb(45, 55, 72);
   letter-spacing: -0.4px;
   line-height: 1.35;
   flex: 1;
@@ -126,13 +126,13 @@ const ShowMore = styled.button`
   font-family: 'Figtree', sans-serif;
   font-size: 20px;
   font-weight: 400;
-  color: #2D3748;
+  color: rgb(45, 55, 72);
   margin-bottom: 64px;
   svg { stroke: #252C42; fill: none; }
 `
 
 const StillSection = styled.div`
-  background: #2D3748;
+  background: rgb(45, 55, 72);
   border-radius: 24px;
   padding: 48px 52px;
   display: flex;
@@ -180,7 +180,7 @@ const SendEmailBtn = styled.button`
   font-family: 'Figtree', sans-serif;
   font-size: 18px;
   font-weight: 500;
-  color: #2D3748;
+  color: rgb(45, 55, 72);
   cursor: pointer;
   white-space: nowrap;
   transition: background 0.2s;

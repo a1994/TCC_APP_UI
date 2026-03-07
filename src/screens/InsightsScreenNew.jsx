@@ -5,7 +5,7 @@ import { useAppContext } from '../context/AppContext'
 
 /* ── Figma "Test Pages" – Insights screen ────────────────────────────────
    Split layout:
-   LEFT panel (35%): dark navy #2D3748, cream quote text, star icon, Continue btn
+   LEFT panel (35%): dark navy rgb(45, 55, 72), cream quote text, star icon, Continue btn
    RIGHT panel (65%): cream #F2EFE0, chart title, descriptive text, bar chart
 ────────────────────────────────────────────────────────────────────────── */
 
@@ -25,7 +25,7 @@ const LeftPanel = styled.div`
   width: 35.4%;
   min-width: 260px;
   max-width: 680px;
-  background: #2D3748;
+  background: rgb(45, 55, 72);
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
@@ -70,7 +70,7 @@ const ContinueBtn = styled.button`
   border: none; cursor: pointer;
   font-family: 'Figtree', sans-serif;
   font-size: 24px; font-weight: 500;
-  color: #2D3748; letter-spacing: -0.96px;
+  color: rgb(45, 55, 72); letter-spacing: -0.96px;
   gap: 0;
   transition: box-shadow 0.2s, transform 0.2s;
   align-self: flex-start;
@@ -115,7 +115,7 @@ const RightPanel = styled.div`
 const ChartTitle = styled.h2`
   font-family: 'Figtree', sans-serif;
   font-size: 45px; font-weight: 500;
-  color: #2D3748; letter-spacing: -1.8px; line-height: 1.2;
+  color: rgb(45, 55, 72); letter-spacing: -1.8px; line-height: 1.2;
   margin-bottom: 20px;
 
   @media (max-width: 768px) {
@@ -200,7 +200,7 @@ const Legend = styled.div`
 const LegendItem = styled.div`
   display: flex; align-items: center; gap: 8px;
   font-family: 'Figtree', sans-serif;
-  font-size: 15px; color: #2D3748;
+  font-size: 15px; color: rgb(45, 55, 72);
 `
 
 const LegendDot = styled.div`

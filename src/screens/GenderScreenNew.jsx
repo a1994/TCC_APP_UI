@@ -17,7 +17,7 @@ const Container = styled.div`
 
 const Sidebar = styled.div`
   width: 29.2%; min-width: 220px; max-width: 340px;
-  background: #2D3748;
+  background: rgb(45, 55, 72);
   clip-path: polygon(0 0, 100% 0, 85% 50%, 100% 100%, 0 100%);
   padding: 48px 28px 48px 40px;
   display: flex; flex-direction: column;
@@ -111,14 +111,14 @@ const TopNav = styled.div`
 const NavBtn = styled.button`
   display: flex; align-items: center; gap: 8px;
   font-family: 'Figtree', sans-serif; font-size: 18px; font-weight: 500;
-  color: #2D3748; background: none; border: none; cursor: pointer;
+  color: rgb(45, 55, 72); background: none; border: none; cursor: pointer;
   letter-spacing: -0.54px;
   svg { stroke: #0A4A7A; stroke-width: 1; fill: none; }
 `
 
 const Question = styled.h2`
   font-family: 'Figtree', sans-serif; font-size: 45px; font-weight: 500;
-  color: #2D3748; letter-spacing: -1.8px; line-height: 1.2;
+  color: rgb(45, 55, 72); letter-spacing: -1.8px; line-height: 1.2;
   margin-bottom: 40px; max-width: 700px;
 
   @media (max-width: 768px) {
@@ -145,7 +145,7 @@ const OptionBtn = styled.button`
   border: ${p => p.selected ? '2px solid #0A4A7A' : '1px solid #D8D2B8'};
   font-family: 'Figtree', sans-serif;
   font-size: 24px; font-weight: 500;
-  color: ${p => p.selected ? '#FFFEF5' : '#2D3748'};
+  color: ${p => p.selected ? '#FFFEF5' : 'rgb(45, 55, 72)'};
   letter-spacing: -0.5px;
   cursor: pointer;
   text-align: left;

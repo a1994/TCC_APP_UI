@@ -6,7 +6,7 @@ const SidebarContainer = styled.div`
   width: 29.2%;
   min-width: 220px;
   max-width: 340px;
-  background: #2D3748;
+  background: rgb(45, 55, 72);
   clip-path: polygon(0 0, 100% 0, 85% 50%, 100% 100%, 0 100%);
   padding: 48px 28px 48px 40px;
   display: flex;

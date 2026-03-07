@@ -23,7 +23,7 @@ const Sidebar = styled.div`
   width: 29.2%;
   min-width: 220px;
   max-width: 340px;
-  background: #2D3748;
+  background: rgb(45, 55, 72);
   clip-path: polygon(0 0, 100% 0, 85% 50%, 100% 100%, 0 100%);
   padding: 48px 28px 48px 40px;
   display: flex;
@@ -162,7 +162,7 @@ const NavBtn = styled.button`
   font-family: 'Figtree', sans-serif;
   font-size: 18px;
   font-weight: 500;
-  color: #2D3748;
+  color: rgb(45, 55, 72);
   background: none;
   border: none;
   cursor: pointer;
@@ -181,7 +181,7 @@ const Question = styled.h2`
   font-family: 'Figtree', sans-serif;
   font-size: 45px;
   font-weight: 500;
-  color: #2D3748;
+  color: rgb(45, 55, 72);
   line-height: 1.2;
   letter-spacing: -1.8px;
   margin-bottom: 36px;
@@ -226,7 +226,7 @@ const Input = styled.input`
   font-family: 'Figtree', sans-serif;
   font-size: 28px;
   font-weight: 500;
-  color: #2D3748;
+  color: rgb(45, 55, 72);
   letter-spacing: -1.12px;
 
   &::placeholder {

@@ -68,7 +68,7 @@ const NavBtn = styled.button`
   font-family: 'Figtree', sans-serif;
   font-size: 18px;
   font-weight: 500;
-  color: #2D3748;
+  color: rgb(45, 55, 72);
   background: none;
   border: none;
   cursor: pointer;
@@ -101,7 +101,7 @@ const Question = styled.h2`
   font-family: 'Figtree', sans-serif;
   font-size: 45px;
   font-weight: 500;
-  color: #2D3748;
+  color: rgb(45, 55, 72);
   line-height: 1.2;
   letter-spacing: -1.8px;
   margin-bottom: 36px;
@@ -129,7 +129,7 @@ const Option = styled.button`
   border-radius: 32px;
   border: 1.5px solid ${p => p.selected ? '#0A4A7A' : '#D8D2B8'};
   background: ${p => p.selected ? '#0A4A7A' : '#F2EFE0'};
-  color: ${p => p.selected ? '#FFFEF5' : '#2D3748'};
+  color: ${p => p.selected ? '#FFFEF5' : 'rgb(45, 55, 72)'};
   font-family: 'Figtree', sans-serif;
   font-size: 18px;
   font-weight: 500;
@@ -195,6 +195,10 @@ const QuestionScreen = ({
 
   const handleSingleChoice = (option) => {
     onAnswerChange(option)
+    // Auto-proceed to next question after a brief delay for single-choice questions
+    setTimeout(() => {
+      onNext()
+    }, 400)
   }
 
   const handleMultipleChoice = (option) => {

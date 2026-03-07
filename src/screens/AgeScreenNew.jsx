@@ -22,7 +22,7 @@ const Sidebar = styled.div`
   width: 29.2%;
   min-width: 220px;
   max-width: 340px;
-  background: #2D3748;
+  background: rgb(45, 55, 72);
   clip-path: polygon(0 0, 100% 0, 85% 50%, 100% 100%, 0 100%);
   padding: 48px 28px 48px 40px;
   display: flex;
@@ -156,7 +156,7 @@ const NavBtn = styled.button`
   display: flex; align-items: center; gap: 8px;
   font-family: 'Figtree', sans-serif;
   font-size: 18px; font-weight: 500;
-  color: #2D3748; background: none; border: none; cursor: pointer;
+  color: rgb(45, 55, 72); background: none; border: none; cursor: pointer;
   letter-spacing: -0.54px;
   svg { stroke: #0A4A7A; stroke-width: 1; fill: none; }
 `
@@ -164,7 +164,7 @@ const NavBtn = styled.button`
 const Question = styled.h2`
   font-family: 'Figtree', sans-serif;
   font-size: 45px; font-weight: 500;
-  color: #2D3748;
+  color: rgb(45, 55, 72);
   letter-spacing: -1.8px; line-height: 1.2;
   margin-bottom: 40px;
 
@@ -179,7 +179,7 @@ const AgeDisplay = styled.div`
   font-family: 'Figtree', sans-serif;
   font-size: 80px;
   font-weight: 500;
-  color: #2D3748;
+  color: rgb(45, 55, 72);
   letter-spacing: -3px;
   margin-bottom: 32px;
 
@@ -227,17 +227,20 @@ const RangeInput = styled.input`
     width: 44px;
     height: 44px;
     border-radius: 50%;
-    background: transparent;
+    background: #0A4A7A;
     cursor: grab;
+    box-shadow: 0 2px 8px rgba(10,74,122,0.35);
+    border: none;
   }
 
   &::-moz-range-thumb {
     width: 44px;
     height: 44px;
     border-radius: 50%;
-    background: transparent;
+    background: #0A4A7A;
     cursor: grab;
     border: none;
+    box-shadow: 0 2px 8px rgba(10,74,122,0.35);
   }
 `
 
@@ -384,7 +387,6 @@ const AgeScreenNew = () => {
             pct={agePct}
             onChange={e => setAge(Number(e.target.value))}
           />
-          <ThumbLabel pct={agePct}>{age}</ThumbLabel>
         </SliderWrapper>
 
         <NextBtn onClick={handleContinue}>
