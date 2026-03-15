@@ -145,16 +145,17 @@ const ContinueButton = styled.button`
   }
 `
 
-const SectionTitleScreen = ({ 
-  sectionNumber, 
-  title, 
-  description, 
-  onContinue, 
-  onBack 
+const SectionTitleScreen = ({
+  sectionNumber,
+  title,
+  description,
+  onContinue,
+  onBack,
+  sidebarStep = 2
 }) => {
   return (
     <Container>
-      <Sidebar currentStep={2} />
+      <Sidebar currentStep={sidebarStep} />
       
       <Main>
         <TopNav>

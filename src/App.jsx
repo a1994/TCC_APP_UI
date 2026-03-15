@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-import { BrowserRouter as Router } from 'react-router-dom'
+import { HashRouter as Router } from 'react-router-dom'
 import styled from 'styled-components'
 import GlobalStyles from './styles/GlobalStyles'
 import AppRouter from './routes/AppRouter'

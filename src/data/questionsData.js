@@ -10,7 +10,7 @@ export const questionsData = {
       {
         id: "s2_q1",
         question: "Which tobacco product do you primarily use?",
-        type: "single",
+        type: "multiple",
         options: [
           { label: "Cigarettes", value: "cigarettes", points: 2 },
           { label: "Gutka / Pan Masala", value: "gutka", points: 2 },

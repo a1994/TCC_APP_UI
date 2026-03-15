@@ -3,6 +3,7 @@ import styled from 'styled-components'
 import { useNavigate } from 'react-router-dom'
 import { useAppContext } from '../context/AppContext'
 import { calculateScore, getScoreInterpretation } from '../data/questionsData'
+import QuitPlanSection from '../components/QuitPlanSection'
 
 const Container = styled.div`
   flex: 1;
@@ -408,6 +409,7 @@ const DashboardScreenNew = () => {
   const { userData, updateProgress, quizAnswers, resetQuiz } = useAppContext()
   const [activeTab, setActiveTab] = useState('score')
   const [activeSubTab, setActiveSubTab] = useState('tobacco')
+  const [showQuitPlan, setShowQuitPlan] = useState(false)
 
   // Calculate score from quiz answers
   const score = useMemo(() => calculateScore(quizAnswers), [quizAnswers])
@@ -537,7 +539,7 @@ const DashboardScreenNew = () => {
             </YouAreText>
 
             <PlanRow>
-              <PlanBtn filled onClick={() => {}}>Your Quit Plan</PlanBtn>
+              <PlanBtn filled onClick={() => setShowQuitPlan(!showQuitPlan)}>Your Quit Plan</PlanBtn>
               <PlanBtn onClick={() => {}}>Progress Roadmap</PlanBtn>
             </PlanRow>
 
@@ -552,6 +554,8 @@ const DashboardScreenNew = () => {
             <DescText>
               {scoreInfo.details}
             </DescText>
+
+            <QuitPlanSection expanded={showQuitPlan} onToggle={() => setShowQuitPlan(!showQuitPlan)} quizAnswers={quizAnswers} />
           </>
         )}
 

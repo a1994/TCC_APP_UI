@@ -189,7 +189,8 @@ const QuestionScreen = ({
   selectedAnswer,
   onAnswerChange,
   onNext,
-  onBack
+  onBack,
+  sidebarStep = 2
 }) => {
   const progress = (currentQuestion / totalQuestions) * 100
 
@@ -220,7 +221,7 @@ const QuestionScreen = ({
 
   return (
     <Container>
-      <Sidebar currentStep={2} />
+      <Sidebar currentStep={sidebarStep} />
       
       <Main>
         <ProgressTrack>

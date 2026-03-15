@@ -97,6 +97,17 @@ const QuizFlow = () => {
 
   const progress = getTotalProgress()
 
+  // Map section keys to sidebar steps (section2=Step2, section3=Step3, etc.)
+  const getSidebarStep = () => {
+    const sectionMap = {
+      'section2': 2,
+      'section3': 3,
+      'section4': 4,
+      'section5': 5
+    }
+    return sectionMap[currentSectionKey] || 2
+  }
+
   // Show section title screen
   if (showSectionTitle) {
     return (
@@ -106,6 +117,7 @@ const QuizFlow = () => {
         description={currentSection.description}
         onContinue={handleSectionContinue}
         onBack={handleSectionBack}
+        sidebarStep={getSidebarStep()}
       />
     )
   }
@@ -121,6 +133,7 @@ const QuizFlow = () => {
       onAnswerChange={handleAnswerChange}
       onNext={handleNext}
       onBack={handleBack}
+      sidebarStep={getSidebarStep()}
     />
   )
 }

@@ -1,0 +1,53 @@
+{% comment %}
+  Template: page.quiz.liquid
+  Purpose: Revoral Quit Test Quiz Integration
+  
+  This template loads the React quiz application
+{% endcomment %}
+
+<div class="revoral-quiz-wrapper">
+  <div id="root"></div>
+</div>
+
+{% comment %} Load Quiz JavaScript (includes all styles via styled-components) {% endcomment %}
+<script type="module" src="{{ 'revoral-quiz.js' | asset_url }}"></script>
+
+<style>
+  /* Full-screen quiz experience */
+  .revoral-quiz-wrapper {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* Optional: Hide Shopify header and footer for immersive experience */
+  body.template-page.page-quiz #shopify-section-header,
+  body.template-page.page-quiz .shopify-section-header,
+  body.template-page.page-quiz #shopify-section-footer,
+  body.template-page.page-quiz .shopify-section-footer,
+  body.template-page.page-quiz .breadcrumbs,
+  body.template-page.page-quiz .announcement-bar {
+    display: none !important;
+  }
+  
+  /* Remove default page padding */
+  body.template-page.page-quiz .page-width,
+  body.template-page.page-quiz main {
+    max-width: 100%;
+    padding: 0;
+    margin: 0;
+  }
+  
+  /* Ensure quiz takes full viewport */
+  body.template-page.page-quiz {
+    margin: 0;
+    padding: 0;
+  }
+  
+  body.template-page.page-quiz #root {
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+  }
+</style>

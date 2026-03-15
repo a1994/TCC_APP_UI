@@ -228,6 +228,16 @@ const GenderScreenNew = () => {
     }
   }
 
+  const handleSelectGender = (selectedGender) => {
+    setGender(selectedGender)
+    // Auto-proceed after brief delay to show selection
+    setTimeout(() => {
+      updateUserData('gender', selectedGender)
+      updateProgress(5)
+      navigate('/quiz')
+    }, 400)
+  }
+
   return (
     <Container>
       <Sidebar>
@@ -276,22 +286,12 @@ const GenderScreenNew = () => {
             <OptionBtn
               key={opt}
               selected={gender === opt}
-              onClick={() => setGender(opt)}
+              onClick={() => handleSelectGender(opt)}
             >
               {opt}
             </OptionBtn>
           ))}
         </OptionsList>
-
-        <NextBtn disabled={!gender} onClick={handleContinue}>
-          Next
-          <ArrowCircle disabled={!gender}>
-            <svg width="27" height="14" viewBox="0 0 27 14">
-              <line x1="0" y1="7" x2="20" y2="7" />
-              <polyline points="14,1 20,7 14,13" />
-            </svg>
-          </ArrowCircle>
-        </NextBtn>
       </Main>
     </Container>
   )
